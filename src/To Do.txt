@@ -1,0 +1,1 @@
+run GamepadButton, copy, text (file name), save button for download in .html file 
